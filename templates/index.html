@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Team Bhumiputri - Smart Farming Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="header-left">
+        <img src="/static/logo.jpeg" class="logo" alt="Logo">
+        <div class="institute-name">DIEMS</div>
+    </div>
+    <div class="header-center">
+        <div class="header-tag">🏆 Smart Agriculture Innovation</div>
+        <h1 class="glow-text">🌱 Team Bhumiputri</h1>
+        <p class="header-sub">Deogiri Institute of Engineering and Management Studies</p>
+        <div class="header-badges">
+            <span class="badge" data-feature="arduino">⚙️ Arduino Powered</span>
+            <span class="badge" data-feature="seeding">🌾 Auto Seeding</span>
+            <span class="badge" data-feature="motor">🤖 Motor Driven</span>
+            <span class="badge" data-feature="monitoring">📡 Live Monitoring</span>
+        </div>
+    </div>
+    <div class="header-right">
+        <div class="header-stat">
+            <span class="stat-num">4+</span>
+            <span class="stat-label">Features</span>
+        </div>
+        <div class="header-stat">
+            <span class="stat-num">5</span>
+            <span class="stat-label">Components</span>
+        </div>
+        <div class="header-stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Automated</span>
+        </div>
+    </div>
+</header>
+
+<!-- ===== MARQUEE IMAGE STRIP ===== -->
+<div class="marquee-wrapper">
+    <div class="marquee-track">
+        <img src="/static/machine1.jpeg" alt="Machine 1">
+        <img src="/static/machine2.jpeg" alt="Machine 2">
+        <img src="/static/machine.jpeg"  alt="Machine 3">
+        <!-- duplicated for seamless loop -->
+        <img src="/static/machine1.jpeg" alt="Machine 1">
+        <img src="/static/machine2.jpeg" alt="Machine 2">
+        <img src="/static/machine.jpeg"  alt="Machine 3">
+    </div>
+</div>
+
+<!-- ===== MACHINE INFO SECTION ===== -->
+<section class="machine-section">
+    <div class="section-header">
+        <h2>🌱 Smart Farming Machine</h2>
+        <p>Automates digging, seed placement, and soil covering — reducing manual labor and boosting efficiency.</p>
+    </div>
+
+    <div class="info-grid">
+        <!-- KEY FEATURES -->
+        <div class="info-block">
+            <div class="info-block-title">⚙️ Key Features</div>
+            <div class="feature-list">
+                <div class="feature-item" data-feature="seed-dispensing">
+                    <span class="feature-icon">🌱</span>
+                    <div>
+                        <strong>Automatic Seed Dispensing</strong>
+                        <p>Precisely drops seeds at set intervals without manual effort.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-feature="digging">
+                    <span class="feature-icon">⛏️</span>
+                    <div>
+                        <strong>Adjustable Digging Mechanism</strong>
+                        <p>Depth-controlled digging adapts to different soil types.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-feature="conveyor">
+                    <span class="feature-icon">🔄</span>
+                    <div>
+                        <strong>Motor-Driven Conveyor</strong>
+                        <p>Smooth belt movement ensures consistent seed placement.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-feature="multi-row">
+                    <span class="feature-icon">🌾</span>
+                    <div>
+                        <strong>Multi-Row Planting</strong>
+                        <p>Plants multiple rows simultaneously for faster coverage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMPONENTS -->
+        <div class="info-block">
+            <div class="info-block-title">🔧 Components Used</div>
+            <div class="component-grid">
+                <div class="component-card" data-component="arduino">
+                    <span>🖥️</span>
+                    <strong>Arduino UNO</strong>
+                    <p>Main controller</p>
+                </div>
+                <div class="component-card" data-component="stepper">
+                    <span>⚡</span>
+                    <strong>Stepper Motors</strong>
+                    <p>Precise movement</p>
+                </div>
+                <div class="component-card" data-component="servo">
+                    <span>🔩</span>
+                    <strong>Servo Motor</strong>
+                    <p>Seed gate control</p>
+                </div>
+                <div class="component-card" data-component="driver">
+                    <span>🔌</span>
+                    <strong>TB6600 Driver</strong>
+                    <p>Motor driver</p>
+                </div>
+                <div class="component-card" data-component="frame">
+                    <span>🏗️</span>
+                    <strong>MS Steel Frame</strong>
+                    <p>Sturdy chassis</p>
+                </div>
+                <div class="component-card" data-component="power">
+                    <span>🔋</span>
+                    <strong>Power Supply</strong>
+                    <p>12V regulated</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SOIL HEALTH MONITORING SECTION ===== -->
+<section class="soil-section">
+    <div class="section-header">
+        <h2>🌍 Soil Health Monitoring</h2>
+        <p>Real-time soil analysis using advanced sensors for optimal crop growth conditions.</p>
+    </div>
+
+    <div class="soil-grid">
+        <!-- pH LEVEL -->
+        <div class="soil-card" id="ph-card">
+            <div class="soil-card-header">
+                <span class="soil-icon">🧪</span>
+                <div>
+                    <h3>pH Level</h3>
+                    <p>Soil Acidity/Alkalinity</p>
+                </div>
+            </div>
+            <div class="soil-value">
+                <span class="value-number" id="ph-value">6.8</span>
+                <span class="value-unit">pH</span>
+            </div>
+            <div class="soil-status" id="ph-status">Optimal Range</div>
+            <div class="soil-sensor">📡 pH Sensor Module</div>
+        </div>
+
+        <!-- SOIL MOISTURE -->
+        <div class="soil-card" id="moisture-card">
+            <div class="soil-card-header">
+                <span class="soil-icon">💧</span>
+                <div>
+                    <h3>Soil Moisture</h3>
+                    <p>Water Content Level</p>
+                </div>
+            </div>
+            <div class="soil-value">
+                <span class="value-number" id="moisture-value">45</span>
+                <span class="value-unit">%</span>
+            </div>
+            <div class="soil-status" id="moisture-status">Good Moisture</div>
+            <div class="soil-sensor">📡 Capacitive Soil Sensor</div>
+        </div>
+
+        <!-- TEMPERATURE -->
+        <div class="soil-card" id="temp-card">
+            <div class="soil-card-header">
+                <span class="soil-icon">🌡️</span>
+                <div>
+                    <h3>Temperature</h3>
+                    <p>Soil Temperature</p>
+                </div>
+            </div>
+            <div class="soil-value">
+                <span class="value-number" id="temp-value">24</span>
+                <span class="value-unit">°C</span>
+            </div>
+            <div class="soil-status" id="temp-status">Ideal Range</div>
+            <div class="soil-sensor">📡 DHT11 Sensor</div>
+        </div>
+
+        <!-- NPK LEVELS -->
+        <div class="soil-card" id="npk-card">
+            <div class="soil-card-header">
+                <span class="soil-icon">🧬</span>
+                <div>
+                    <h3>NPK Levels</h3>
+                    <p>Nitrogen-Phosphorus-Potassium</p>
+                </div>
+            </div>
+            <div class="npk-values">
+                <div class="npk-item">
+                    <span class="npk-label">N</span>
+                    <span class="npk-val" id="n-value">78</span>
+                </div>
+                <div class="npk-item">
+                    <span class="npk-label">P</span>
+                    <span class="npk-val" id="p-value">65</span>
+                </div>
+                <div class="npk-item">
+                    <span class="npk-label">K</span>
+                    <span class="npk-val" id="k-value">82</span>
+                </div>
+            </div>
+            <div class="soil-status" id="npk-status">Balanced Nutrients</div>
+            <div class="soil-sensor">📡 NPK Sensor Kit</div>
+        </div>
+    </div>
+
+    <!-- CONTROL BUTTONS -->
+    <div class="control-panel">
+        <button class="control-btn primary" id="check-soil-btn">
+            <span class="btn-icon">🔍</span>
+            Check Soil Status
+        </button>
+        <button class="control-btn secondary" id="irrigation-btn">
+            <span class="btn-icon">💦</span>
+            <span class="btn-text">Start Irrigation</span>
+        </button>
+    </div>
+
+    <!-- STATUS MESSAGES -->
+    <div class="status-messages" id="status-messages"></div>
+</section>
+
+<!-- ===== INFORMATION MODAL ===== -->
+<div class="modal-overlay" id="info-modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3 id="modal-title">Information</h3>
+            <button class="modal-close" onclick="closeModal()">×</button>
+        </div>
+        <div class="modal-body" id="modal-body">
+            <!-- Dynamic content will be inserted here -->
+        </div>
+        <div class="modal-footer">
+            <button class="modal-btn primary" onclick="closeModal()">Got it!</button>
+        </div>
+    </div>
+</div>
+
+<!-- ===== CARDS ROW ===== -->
+<div class="container">
+    <!-- LIVE DATA CARD -->
+    <div class="card">
+        <div class="card-header-strip">📊 Live Machine Data</div>
+        <div class="data-row"><span class="data-label">🟢 Status</span><span class="data-val" id="status">Active</span></div>
+        <div class="data-row"><span class="data-label">⚡ Motor Speed</span><span class="data-val" id="motor">1200 RPM</span></div>
+        <div class="data-row"><span class="data-label">🌱 Seed Count</span><span class="data-val" id="seed">847</span></div>
+        <div class="data-row"><span class="data-label">📏 Soil Depth</span><span class="data-val" id="depth">5.2 cm</span></div>
+        <div class="data-row"><span class="data-label">🔄 Conveyor</span><span class="data-val" id="conveyor">Running</span></div>
+    </div>
+
+    <!-- FAQ CARD -->
+    <div class="card faq-card">
+        <div class="card-header-strip">❓ Frequently Asked Questions</div>
+
+        <div class="faq-item">
+            <button class="faq">How does the machine work?</button>
+            <div class="panel">It automates digging, seed dropping, and soil covering using Arduino-controlled stepper and servo motors with real-time soil monitoring.</div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq">What sensors are used for soil monitoring?</button>
+            <div class="panel">We use pH sensors, capacitive soil moisture sensors, DHT11 for temperature, and NPK sensor kits for nutrient analysis.</div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq">How accurate is the soil analysis?</button>
+            <div class="panel">Our sensors provide ±0.1 pH accuracy, ±2% moisture precision, and reliable NPK readings for optimal farming decisions.</div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq">Can it work with different crop types?</button>
+            <div class="panel">Yes, the system adapts soil parameters and seeding patterns based on crop requirements through programmable settings.</div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq">What happens if soil conditions are poor?</button>
+            <div class="panel">The system alerts farmers and can automatically trigger irrigation or recommend soil treatment based on sensor readings.</div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== CHATBOT ===== -->
+<div class="chatbot" id="chatbot-btn">💬 Chat Assistant</div>
+
+<!-- ===== CHATBOT WINDOW ===== -->
+<div class="chatbot-window" id="chatbot-window">
+    <div class="chatbot-header">
+        <span>🤖 Smart Farm Assistant</span>
+        <button class="chatbot-close" id="chatbot-close">×</button>
+    </div>
+    <div class="chatbot-messages" id="chatbot-messages">
+        <div class="bot-message">
+            <span class="bot-avatar">🤖</span>
+            <div class="message-content">
+                Hello! I'm your Smart Farm Assistant. I can help you with:
+                <ul>
+                    <li>Soil analysis interpretation</li>
+                    <li>Irrigation recommendations</li>
+                    <li>Machine troubleshooting</li>
+                    <li>Crop optimization tips</li>
+                </ul>
+                How can I assist you today?
+            </div>
+        </div>
+    </div>
+    <div class="chatbot-input">
+        <input type="text" placeholder="Type your question..." id="chatbot-input">
+        <button id="chatbot-send">Send</button>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div class="footer-inner">
+        <span>🌱 Team Bhumiputri</span>
+        <span>|</span>
+        <span>Deogiri Institute of Engineering and Management Studies</span>
+        <span>|</span>
+        <span>© 2026 All Rights Reserved</span>
+    </div>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
